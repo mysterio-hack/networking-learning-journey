@@ -78,7 +78,8 @@ end
 
 `no shutdown` turns the port on. Once a cable is connected, the router prints `changed state to up`.
 
-<img width="458" height="263" alt="image" src="https://github.com/user-attachments/assets/6c70a44d-1abc-41a8-a77d-f6a4f92f2be8" />
+<img width="442" height="221" alt="image" src="https://github.com/user-attachments/assets/cd7b509a-0569-4751-8273-a9835707423c" />
+
 
 
 ### Step 4: Add interface descriptions
